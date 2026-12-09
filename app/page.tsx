@@ -1,7 +1,6 @@
 import { lastUpdated } from "@/content/bio";
 import { socials } from "@/content/links";
 import SocialIcon from "@/components/SocialIcon";
-import NetworkStats from "@/components/NetworkStats";
 
 function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
@@ -20,42 +19,35 @@ export default function Home() {
 
       <section>
         <p>
-          Co-creator of <strong>Darkbloom</strong> - own and share local AI.
+          I am on the executive team at <ExternalLink href="https://eigenlabs.org/">Eigen Labs</ExternalLink> where
+          we work on novel coordination technologies. Currently we are working on distributed private
+          inference and open collaborative science.
         </p>
-        <p>
-          <NetworkStats />{" "}
-          <ExternalLink href="https://console.darkbloom.dev/stats">Network stats</ExternalLink>.
-        </p>
-        <p>
-          I worked on the executive team at{" "}
-          <ExternalLink href="https://eigenlabs.org/">Eigen Labs</ExternalLink>, leading product
-          strategy and partnerships. Backed by a16z and others; <strong>$200M+ raised</strong>.
-        </p>
+        <ul>
+          <li>
+            <strong>Darkbloom</strong> (co-creator): served{" "}
+            <ExternalLink href="https://console.darkbloom.dev/stats">1.5T tokens</ExternalLink> on
+            consumer hardware in its first three months.
+          </li>
+          <li>
+            <strong>Yukon</strong> (inception): signed its first three research partners (EF, Poolside, and Lighter).
+          </li>
+          <li>
+            <strong>Commit-Boost</strong> (co-initiator): adopted by more than half of Ethereum’s
+            validators, securing $50B+.
+          </li>
+          <li>
+            <strong>EigenLayer</strong> (research → BD → special projects): helped
+            grow the protocol to $20B in value.
+          </li>
+          <li>
+            <strong>EigenDA</strong> (General Manager): grew from $0 to $2B in assets and from 0% to 75% market share.
+          </li>
+        </ul>
       </section>
 
       <section>
-        <h2>Past work</h2>
-        <ul>
-          <li>
-            <strong>Commit Boost</strong>: started the HFT Ethereum validator sidecar, now used
-            by <strong>50% of validators ($50B+)</strong>.
-          </li>
-          <li>
-            <strong>EigenCloud</strong>: worked on verifiable compute infrastructure securing{" "}
-            <strong>$20B+ in assets</strong>.
-          </li>
-          <li>
-            <strong>Yukon</strong>: worked on open research whose results{" "}
-            <ExternalLink href="https://spectrum.ieee.org/google-quantum-cryptography-zero-knowledge">
-              surpassed Google&rsquo;s quantum-circuit benchmark
-            </ExternalLink>
-            , accelerated open-weight AI models{" "}
-            <ExternalLink href="https://www.yukon.org/mlxfast">up to 3.3× on Apple Silicon</ExternalLink>
-            , and delivered a{" "}
-            <ExternalLink href="https://www.yukon.org/lighter">9.5× zero-knowledge prover speedup</ExternalLink>
-            .
-          </li>
-        </ul>
+        <p><strong>Past work:</strong> WHO (COVID Policy); ZhenFund (Healthcare Investing)</p>
 
         <p>
           Fellow at the{" "}
@@ -70,7 +62,7 @@ export default function Home() {
         <p>
           I invest in founders working at the frontier and help with positioning and
           go-to-market. Co-investments alongside{" "}
-          <strong>Paradigm, a16z crypto, and Polychain</strong>.
+          <strong>Paradigm and a16z frontier</strong>.
         </p>
       </section>
 
