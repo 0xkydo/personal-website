@@ -18,9 +18,9 @@ export default function Home() {
 
       <section>
         <p>
-          I am on the executive team at <ExternalLink href="https://eigenlabs.org/">Eigen Labs</ExternalLink> where
-          we work on novel coordination technologies. Currently we are working on distributed private
-          inference and open collaborative science.
+          I’m on the executive team at <ExternalLink href="https://eigenlabs.org/">Eigen Labs</ExternalLink>{" "}
+          ($200M+ from a16z &amp; others). We work on distributed private inference and
+          open collaborative science.
         </p>
         <ul>
           <li>
