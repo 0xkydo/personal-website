@@ -214,9 +214,7 @@ a:focus-visible {
   border-top: 1px solid var(--border);
   color: var(--fg-muted);
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: flex-end;
 }
 
 /* Responsive */

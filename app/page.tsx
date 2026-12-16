@@ -1,4 +1,3 @@
-import { lastUpdated } from "@/content/bio";
 import { socials } from "@/content/links";
 import SocialIcon from "@/components/SocialIcon";
 
@@ -25,36 +24,64 @@ export default function Home() {
         </p>
         <ul>
           <li>
-            <strong>Darkbloom</strong> (co-creator): served{" "}
+            <strong>Darkbloom</strong> (co-creator) served{" "}
             <ExternalLink href="https://console.darkbloom.dev/stats">1.5T tokens</ExternalLink> on
-            consumer hardware in its first three months.
+            local AI hardware in its first three months.
           </li>
           <li>
-            <strong>Yukon</strong> (inception): signed its first three research partners (EF, Poolside, and Lighter).
+            <strong><ExternalLink href="https://yukon.org/">Yukon</ExternalLink></strong>{" "}
+            (inception) builds the open scientific commons for cryptography and beyond.
           </li>
           <li>
-            <strong>Commit-Boost</strong> (co-initiator): adopted by more than half of Ethereum’s
-            validators, securing $50B+.
-          </li>
-          <li>
-            <strong>EigenLayer</strong> (research → BD → special projects): helped
-            grow the protocol to $20B in value.
-          </li>
-          <li>
-            <strong>EigenDA</strong> (General Manager): grew from $0 to $2B in assets and from 0% to 75% market share.
+            <strong>Commit-Boost</strong> (co-initiator) is HFT infrastructure for half of
+            Ethereum’s validators, securing $50B+.
           </li>
         </ul>
       </section>
 
       <section>
-        <p><strong>Past work:</strong> WHO (COVID Policy); ZhenFund (Healthcare Investing)</p>
+        <p>
+          I’m also a fellow at the{" "}
+          <ExternalLink href="https://thedrcenter.org/">Decentralization Research Center</ExternalLink>{" "}
+          and an occasional guest lecturer at{" "}
+          <ExternalLink href="https://law.stanford.edu/">Stanford Law</ExternalLink>.
+        </p>
 
         <p>
-          Fellow at the{" "}
-          <ExternalLink href="https://thedrcenter.org/">Decentralization Research Center</ExternalLink>
-          . Occasional guest lecturer at{" "}
-          <ExternalLink href="https://law.stanford.edu/">Stanford Law School</ExternalLink>.
+          <strong>Past:</strong> WHO (COVID Policy), ZhenFund (Healthcare Investing),
+          Stanford School of Medicine (MS)
         </p>
+      </section>
+
+      <section>
+        <h2>Projects</h2>
+        <ul>
+          <li>
+            <ExternalLink href="https://license.kydo.sh/">Open Model License Dashboard</ExternalLink>
+          </li>
+          <li>
+            <ExternalLink href="https://inkling.kydo.sh/">Inkling 2 Mini Explorer</ExternalLink>
+          </li>
+          <li>
+            <ExternalLink href="https://flow.kydo.sh/">AI Chip Flow Map</ExternalLink>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Thoughts</h2>
+        <ul>
+          <li>
+            <ExternalLink href="https://x.com/0xkydo/status/2114733321603129785">
+              Cyber and token price
+            </ExternalLink>
+          </li>
+          <li>
+            <ExternalLink href="https://x.com/0xkydo/status/2026020594626740652">
+              The Forker’s Manifesto for The Intelligence Revolution
+            </ExternalLink>
+          </li>
+        </ul>
       </section>
 
       <section>
@@ -67,7 +94,6 @@ export default function Home() {
       </section>
 
       <footer className="footer">
-        <span>Last updated: {lastUpdated}</span>
         <nav className="socials" aria-label="Social links">
           {socials.map((s) => (
             <a
