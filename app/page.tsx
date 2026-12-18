@@ -18,6 +18,11 @@ export default function Home() {
 
       <section>
         <p>
+          I build technology to empower the individual. Right now, I’m developing
+          tools to reduce friction so people can coordinate more easily in the
+          post-AGI world.
+        </p>
+        <p>
           I’m on the executive team at <ExternalLink href="https://eigenlabs.org/">Eigen Labs</ExternalLink>{" "}
           ($200M+ from a16z &amp; others). We work on distributed private inference and
           open collaborative science.
