@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish kydo.sh"
+  short_description: "Test and publish kydo.sh through GitHub main"
+  default_prompt: "Use $publish-kydo to test the reviewed personal website changes, push only those changes to main, and verify the automatic Vercel release."
